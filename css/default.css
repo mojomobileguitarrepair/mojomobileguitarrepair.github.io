@@ -161,6 +161,11 @@ ol.carousel-indicators {
 	background: #191919;
 }
 
+.required:after {
+	content: " *";
+	color: #fafd02;
+}
+
 #footer {
 	background-color: rgb(0, 0, 0);
 }
