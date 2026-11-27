@@ -546,7 +546,7 @@
     <!-- First and Last Name -->
     <div class="form-row">
         <div class="form-group col-md-6">
-            <label for="firstName">First Name *</label>
+            <label class="required" for="firstName">First Name</label>
             <input type="text"
                    class="form-control"
                    id="firstName"
@@ -556,7 +556,7 @@
         </div>
 
         <div class="form-group col-md-6">
-            <label for="lastName">Last Name *</label>
+            <label class="required" for="lastName">Last Name</label>
             <input type="text"
                    class="form-control"
                    id="lastName"
@@ -568,7 +568,7 @@
 
     <!-- Email Address -->
     <div class="form-group">
-        <label for="repair-email">Email address *</label>
+        <label class="required" for="repair-email">Email address</label>
         <input class="form-control"
                id="repair-email"
                name="email"
@@ -589,18 +589,19 @@
         </div>
 
         <div class="form-group col-md-6">
-            <label for="repair-location">City or ZIP code</label>
+            <label class="required" for="repair-location">City or ZIP code</label>
             <input class="form-control"
                    id="repair-location"
                    name="location"
                    type="text"
-                   placeholder="For pickup and delivery planning">
+                   placeholder="For pickup and delivery planning"
+				   required>
         </div>
     </div>
 
     <!-- Instrument -->
     <div class="form-group">
-        <label for="repair-instrument">Instrument *</label>
+        <label class="required" for="repair-instrument">Instrument</label>
         <select class="form-control"
                 id="repair-instrument"
                 name="instrument"
@@ -615,7 +616,7 @@
 
     <!-- Repair Description -->
     <div class="form-group">
-        <label for="repair-details">How can I help? *</label>
+        <label class="required" for="repair-details">How can I help?</label>
         <textarea class="form-control"
                   id="repair-details"
                   name="repair_description"
